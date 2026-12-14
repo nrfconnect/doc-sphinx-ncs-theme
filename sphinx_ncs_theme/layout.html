@@ -17,6 +17,15 @@
   rel="shortcut icon"
   href="{{ pathto('_static/images/favicon.ico', 1) }}"
 />
+
+{%- if theme_install_kapa|tobool %}
+<link
+  rel="stylesheet"
+  href="{{ pathto('_static/css/kapa-widget.css', 1) }}"
+/>
+<script src="{{ pathto('_static/js/kapa-widget.js', 1) }}"></script>
+{% endif %}
+
 {% endblock %} {%- block sidebartitle %}
 
 <a href="{{ pathto(root_doc|default(master_doc)) }}">
