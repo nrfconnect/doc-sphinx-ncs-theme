@@ -1,7 +1,7 @@
 import os
 
 
-__version__ = "2.0.6"
+__version__ = "2.1.0"
 
 
 def setup(app):
