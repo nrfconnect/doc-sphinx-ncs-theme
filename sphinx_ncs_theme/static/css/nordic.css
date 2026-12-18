@@ -1334,6 +1334,10 @@ kbd {
 .wy-menu-vertical li:has(ul) > a:has(.toctree-expand)::after {
   content: none !important;
 }
+/* Keep wrapped titles clear of the expand toggle (right: 2.5em + width: 1.75em) */
+.wy-menu-vertical li > a:has(> .toctree-expand) {
+  padding-right: 4.5em !important;
+}
 /* Right-aligned chevron toggle (replaces default RTD +/left placement) */
 .wy-menu-vertical .toctree-expand {
   visibility: visible !important;
